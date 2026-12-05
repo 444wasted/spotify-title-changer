@@ -7,7 +7,7 @@ Changes the default Spotify window title from "Spotify Free/Premium" to "Spotify
 
 First, clone the repo with
 ```bash
-git clone 
+git clone https://github.com/444wasted/spotify-title-changer.git
 ```
 Then get into its directory with
 ```bash
@@ -18,3 +18,4 @@ Then add it to your Spicetify installation with
 spicetify config extensions spotify-title-changer.js
 spicetify apply
 ```
+Then restart Spotify.
