@@ -1,4 +1,4 @@
-# Spotify title changer
+# Spotify Title Changer
 
 Changes the default Spotify window title from "Spotify Free/Premium" to "Spotify"
 ![alt text](screenshot.png)

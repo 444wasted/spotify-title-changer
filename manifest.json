@@ -1,6 +1,6 @@
 [
   {
-    "name": "Spotify-title-changer",
+    "name": "Spotify Title Changer",
     "description": "Changes the default Spotify window title from Spotify Free/Premium to Spotify",
     "preview": "screenshot.png",
     "main": "spicetify-title-changer.js",
